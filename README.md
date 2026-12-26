@@ -2,13 +2,13 @@
 
 《知足齋毉辯》是擇善居摹刻的德本醫論，千葉大學藏本的朱紙見返題「毉辯」，正文題「毉之辯」。這本黑底白字的醫書先談飲食與腹中，再論脈象、寒熱及脾胃。文末記乙酉歲霜月，署名下有花押，對頁另有墨書題記。這些特徵可供研究日本醫學思想、醫書的摹刻與流傳以及漢字和片假名的連寫。
 
-一冊 16 幅均可定位原圖，提供逐欄本、閱讀本、TXT、JSON、TSV、TEI XML 與 PDF。AI 初錄，尚未逐欄回圖覆核。疑讀另標，未經人工全文校訂。
+一冊 16 幅均可定位原圖，提供逐欄本、閱讀本、TXT、JSON、TSV、TEI XML 與 PDF。兩份獨立 AI 讀稿經逐欄回圖裁定，附校訂紀錄。疑讀另標，未經人工全文校訂。
 
 Chisokusai iben is a Japanese medical essay attributed to Nagata Tokuhon. Chiba University Library’s copy opens with a red title leaf and reproduces cursive writing in white on black. It discusses digestion, the pulse and distinctions between heat and cold. A dated subscription, a personal mark and a handwritten inscription on the facing page document the transmission of the text.
 
-All 16 frames link to their images. The release includes column and reading editions in TXT, JSON, TSV, TEI XML and PDF. Initial AI transcription, pending image review. Doubtful readings are marked. No full human collation.
+All 16 frames link to their images. The release includes column and reading editions in TXT, JSON, TSV, TEI XML and PDF. Two independent AI readings checked against the image, with a decision log. Doubtful readings are marked. No full human collation.
 
-**v0.1.0** · [本版下載](https://github.com/poplolioi11/chiba-300054999-chisokusai-iben/releases/tag/v0.1.0) · [書誌](https://kokusho.nijl.ac.jp/biblio/300054999) · [IIIF](https://kokusho.nijl.ac.jp/biblio/300054999/manifest) · [GitHub](https://github.com/poplolioi11/chiba-300054999-chisokusai-iben)
+**v0.2.0** · [本版下載](https://github.com/poplolioi11/chiba-300054999-chisokusai-iben/releases/tag/v0.2.0) · [書誌](https://kokusho.nijl.ac.jp/biblio/300054999) · [IIIF](https://kokusho.nijl.ac.jp/biblio/300054999/manifest) · [GitHub](https://github.com/poplolioi11/chiba-300054999-chisokusai-iben)
 
 ## 閱讀與查證 · Reading and verification
 
@@ -31,14 +31,14 @@ The reading edition covers the 11 images with transcribed columns, 002, 003 and 
 ## 檔案與限制 · Files and limitations
 
 - [book.json](book.json) 與 [columns.tsv](columns.tsv) 保存逐欄文字。[book.tei.xml](book.tei.xml) 以 pb 標幅、ab 標欄或項目、unclear 標暫讀、gap 標未辨。XML 已解析及核對字串，未作專門 TEI schema 認證。
-- [uncertainty.tsv](uncertainty.tsv) 索引 24 組行內標記，offset 自欄首第 0 個 Unicode 碼位起，含編輯符號。另見 [annotations.tsv](annotations.tsv) 所列 40 則逐幅說明，兩表可重疊，不可相加為錯字數。
+- [uncertainty.tsv](uncertainty.tsv) 索引 22 組行內標記，offset 自欄首第 0 個 Unicode 碼位起，含編輯符號。另見 [annotations.tsv](annotations.tsv) 所列 22 則逐幅說明，兩表可重疊，不可相加為錯字數。
 - [frames.tsv](frames.tsv) links each IIIF canvas and the source image used for review. SHA-256 values describe those image bytes. [statistics.json](statistics.json) counts marked spans and notes separately.
-- 初錄版尚無覆核訂正表。 This initial edition has no review log.
+- [changes.json](changes.json) 列逐題處理與圖像定位，含保留及待核。對讀[初錄版](https://github.com/poplolioi11/chiba-300054999-chisokusai-iben/tree/v0.1.0)。 The review log records editorial decisions, including unchanged and unresolved readings.
 - JSON and TSV retain the marked columns. TEI XML was parsed and checked against them without a formal TEI schema validation. The uncertainty index counts marked spans from offset zero within each column. Frame notes may overlap with those spans. Neither count measures errors.
 
 ## Methods
 
-<p>AI 依影像逐幅初錄。逐欄本分錄題簽、見返、正文及墨書題記。保留片假名、重文記號、合文和疑字，印記與花押見幅註。閱讀版依欄換行，未加現代標點。</p><p>Initial AI transcription from the images. The transcription separates the cover label, title leaf, text and handwritten inscription. It preserves katakana, iteration marks, ligatures and uncertain readings. Frame notes record stamps and the signature mark. The reading edition follows the original columns without modern punctuation.</p>
+<p>兩份獨立 AI 讀稿分開封存，逐幅對照原圖，保留校記與疑讀。逐欄本分錄題簽、見返、正文及墨書題記。保留片假名、重文記號、合文和疑字，印記與花押見幅註。閱讀版依欄換行，未加現代標點。</p><p>Two independent AI readings were checked against the scans. Decisions and uncertainties are recorded. The transcription separates the cover label, title leaf, text and handwritten inscription. It preserves katakana, iteration marks, ligatures and uncertain readings. Frame notes record stamps and the signature mark. The reading edition follows the original columns without modern punctuation.</p>
 
 ## Notes
 
@@ -48,6 +48,6 @@ The reading edition covers the 11 images with transcribed columns, 002, 003 and 
 
 ## 引用和訂正 · Citation and corrections
 
-曲宸宇（Chen-Yu Chu，GitHub [poplolioi11](https://github.com/poplolioi11)）整理。Chu, Chen-Yu (2026). *《知足齋毉辯》（德本，擇善居摹刻，千葉大學附屬圖書館亥鼻分館，國書 300054999） / Chisokusai iben — Tokuhon’s Discourse on Medicine, a White-on-Black Facsimile*. v0.1.0. GitHub. https://github.com/poplolioi11/chiba-300054999-chisokusai-iben/releases/tag/v0.1.0
+曲宸宇（Chen-Yu Chu，GitHub [poplolioi11](https://github.com/poplolioi11)）整理。Chu, Chen-Yu (2026). *《知足齋毉辯》（德本，擇善居摹刻，千葉大學附屬圖書館亥鼻分館，國書 300054999） / Chisokusai iben — Tokuhon’s Discourse on Medicine, a White-on-Black Facsimile*. v0.2.0. GitHub. https://github.com/poplolioi11/chiba-300054999-chisokusai-iben/releases/tag/v0.2.0
 
 請透過 [GitHub Issues](https://github.com/poplolioi11/chiba-300054999-chisokusai-iben/issues) 提供版本、幅欄、現讀、建議讀法與原圖依據。Use the version URL and column ID to report a correction. See [rights](LICENSE.md).

@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader><fileDesc><titleStmt><title>《知足齋毉辯》（德本，擇善居摹刻，千葉大學附屬圖書館亥鼻分館，國書 300054999） / Chisokusai iben — Tokuhon’s Discourse on Medicine, a White-on-Black Facsimile</title><editor>Chen-Yu Chu</editor></titleStmt><publicationStmt><publisher>GitHub</publisher><idno type="URL">https://github.com/poplolioi11/chiba-300054999-chisokusai-iben/releases/tag/v0.1.0</idno><availability><p>Editorial material CC BY 4.0. See LICENSE.md.</p></availability></publicationStmt><sourceDesc><p>「知足斎医弁」（千葉大学附属図書館所蔵・提供）を翻刻・編集。 <ref target="https://kokusho.nijl.ac.jp/biblio/300054999">74412</ref></p></sourceDesc></fileDesc><encodingDesc><editorialDecl><p>〖 〗標暫讀，□ 標未辨。每欄各占一行，照錄假名和疑字，保留短欄空白，原件未加句讀，整理時亦不另加標點。 ab represents one vertical column. Tentative readings use unclear. The signature flourish is described in the region index.</p></editorialDecl></encodingDesc></teiHeader><text><body><div><head>知足齋毉辯</head><pb n="001" facs="https://kokusho.nijl.ac.jp/biblio/300054999/canvas/0"/>
+<pb n="002" facs="https://kokusho.nijl.ac.jp/biblio/300054999/canvas/1"/>
+<ab xml:id="c002L01" type="label" n="L01"><unclear>知</unclear>足齋毉辯</ab>
+<pb n="003" facs="https://kokusho.nijl.ac.jp/biblio/300054999/canvas/2"/>
+<ab xml:id="c003R01" type="label" n="R01">甲斐徳本翁真蹟</ab>
+<ab xml:id="c003R02" type="label" n="R02">毉辯</ab>
+<ab xml:id="c003R03" type="label" n="R03">擇善居摹刻</ab>
+<pb n="004" facs="https://kokusho.nijl.ac.jp/biblio/300054999/canvas/3"/>
+<pb n="005" facs="https://kokusho.nijl.ac.jp/biblio/300054999/canvas/4"/>
+<pb n="006" facs="https://kokusho.nijl.ac.jp/biblio/300054999/canvas/5"/>
+<ab xml:id="c006L01" type="label" n="L01">毉之辯</ab>
+<ab xml:id="c006L02" type="column" n="L02">万病利<unclear>ツ</unclear>カヘテ煩ト思</ab>
+<ab xml:id="c006L03" type="column" n="L03">ヘシ人ノ身ハ上下ヌキトヲ</ab>
+<ab xml:id="c006L04" type="column" n="L04">シ也上焦ヨリ飲食ヲ入</ab>
+<ab xml:id="c006L05" type="column" n="L05">レハ中焦ニテ<unclear>化</unclear>シコシラヘテ</ab>
+<pb n="007" facs="https://kokusho.nijl.ac.jp/biblio/300054999/canvas/6"/>
+<ab xml:id="c007R01" type="column" n="R01">下焦ヘヤル水汁ヲハ小便ニ</ab>
+<ab xml:id="c007R02" type="column" n="R02">送リ<unclear>粱</unclear>糟ヲハ大便ニ送下</ab>
+<ab xml:id="c007R03" type="column" n="R03">シテサハリモナク腹中ニテ</ab>
+<ab xml:id="c007R04" type="column" n="R04">尅化シ下ス時ハ何ノ病モナ</ab>
+<ab xml:id="c007R05" type="column" n="R05">クコヽロ能身モ熱セス天氣</ab>
+<ab xml:id="c007L01" type="column" n="L01">ノ雲モナクハレテ日月ノ光モク</ab>
+<ab xml:id="c007L02" type="column" n="L02">ラカラヌヨウ也若又腹中ニテ</ab>
+<ab xml:id="c007L03" type="column" n="L03">食物化シカ子利ツカヘ水穀ノ</ab>
+<ab xml:id="c007L04" type="column" n="L04">毒ヲ貯時ハ身ニ寒熱コモ</ab>
+<ab xml:id="c007L05" type="column" n="L05">リ色々サマ〱ノ病トナリ煩也</ab>
+<pb n="008" facs="https://kokusho.nijl.ac.jp/biblio/300054999/canvas/7"/>
+<ab xml:id="c008R01" type="column" n="R01">喩ハ器ノ内ヘアワキモノヲ入口</ab>
+<ab xml:id="c008R02" type="column" n="R02">ヲ塞テ有ニ似タリ何レノ病ヲモ</ab>
+<ab xml:id="c008R03" type="column" n="R03"><unclear>ヲ</unclear>トウタセハ濁タル血ハスミテ熱</ab>
+<ab xml:id="c008R04" type="column" n="R04">氣サメ筋ヤハラキ氣ハ能ナリ</ab>
+<ab xml:id="c008R05" type="column" n="R05">頭ノ痛モノキ虫積ハナレ足アタヽ</ab>
+<ab xml:id="c008L01" type="column" n="L01">マリ食モスヽミテ色々ノ煩ハノキテ</ab>
+<ab xml:id="c008L02" type="column" n="L02">ナヲルナリ</ab>
+<ab xml:id="c008L03" type="column" n="L03">脉浮表証皆風寒ヨリ起ト心</ab>
+<ab xml:id="c008L04" type="column" n="L04">得ヘシ何レノ煩ナリトモ脉タニ浮</ab>
+<ab xml:id="c008L05" type="column" n="L05">テ出ハ先麻桂ノ類ニテ汗ヲ出ヘシ</ab>
+<pb n="009" facs="https://kokusho.nijl.ac.jp/biblio/300054999/canvas/8"/>
+<ab xml:id="c009R01" type="column" n="R01">脉沉テハヤク打ハ必裏ノ病ナリ</ab>
+<ab xml:id="c009R02" type="column" n="R02">裏証ト云ハ臟内ヘ病入テ胃ヨリ</ab>
+<ab xml:id="c009R03" type="column" n="R03">起リ腹中ヨリモ<unclear>ワ</unclear>テ出タル</ab>
+<ab xml:id="c009R04" type="column" n="R04">煩也只少シ下シテ好シ玉丹脾積</ab>
+<ab xml:id="c009R05" type="column" n="R05">圓ナトヲ兼用<unclear>ケ</unclear>ヨシ巴豆ナトノ</ab>
+<ab xml:id="c009L01" type="column" n="L01">大キニ入タル藥ニテハ身カモメル</ab>
+<ab xml:id="c009L02" type="column" n="L02">ユヘ弱リタル病人幼者ナトハ用</ab>
+<ab xml:id="c009L03" type="column" n="L03">カタシ</ab>
+<ab xml:id="c009L04" type="column" n="L04">脉數熱氣ヲハ傷寒雜病ノ</ab>
+<ab xml:id="c009L05" type="column" n="L05">コトク治スヘシ此外別ニ手板ナシ</ab>
+<pb n="010" facs="https://kokusho.nijl.ac.jp/biblio/300054999/canvas/9"/>
+<ab xml:id="c010R01" type="column" n="R01">治方ハ汗吐下和ヨリ外ノ秘術ナ</ab>
+<ab xml:id="c010R02" type="column" n="R02">キソ何トコト〱ク神変不思</ab>
+<ab xml:id="c010R03" type="column" n="R03">議ノ藥有ト人ノ云トモ別ナル<unclear>テ</unclear>ハナシ</ab>
+<ab xml:id="c010R04" type="column" n="R04">タヽ病ハ熱シテ利ツカヘ身ノ内毒</ab>
+<ab xml:id="c010R05" type="column" n="R05">コモリイツヘキ方ナク立居ニ苦ミ</ab>
+<ab xml:id="c010L01" type="column" n="L01"><unclear>悶</unclear>テ煩ト思ヘシ万病先ハ風ヨリ</ab>
+<ab xml:id="c010L02" type="column" n="L02">起ル</ab>
+<ab xml:id="c010L03" type="column" n="L03">男女老少ニヨラス何ノ証トモ分別</ab>
+<ab xml:id="c010L04" type="column" n="L04">シカタキ病有大方脉ハ平ニシテ少シハヤ</ab>
+<ab xml:id="c010L05" type="column" n="L05">キ方ナリ<unclear>瘡</unclear>氣ヲフクムカト心ヲ付ヘシ</ab>
+<pb n="011" facs="https://kokusho.nijl.ac.jp/biblio/300054999/canvas/10"/>
+<ab xml:id="c011R01" type="column" n="R01">瘡氣ハ必骨痛テ寒サイフリヲ</ab>
+<ab xml:id="c011R02" type="column" n="R02">スル身ウ經テヤスルモノ<unclear>ワ</unclear>伏熱ナリ</ab>
+<ab xml:id="c011R03" type="column" n="R03"><unclear>唐</unclear>瘡ノ類横根<unclear>淋</unclear>病ニテノ声ノタヽ</ab>
+<ab xml:id="c011R04" type="column" n="R04">ヌ<unclear>事</unclear></ab>
+<ab xml:id="c011R05" type="column" n="R05">惡瘡頭瘡身骨痛テ中風</ab>
+<ab xml:id="c011L01" type="column" n="L01">ニ似タル病</ab>
+<ab xml:id="c011L02" type="column" n="L02">咽氣脚氣乱心癲癇</ab>
+<ab xml:id="c011L03" type="column" n="L03">筋ツマル<unclear>事</unclear></ab>
+<ab xml:id="c011L04" type="column" n="L04">物<unclear>久</unclear>テナヲリカ子タル此ノ類ノ病大方</ab>
+<ab xml:id="c011L05" type="column" n="L05">瘡家ノ藥ニテヨシ</ab>
+<pb n="012" facs="https://kokusho.nijl.ac.jp/biblio/300054999/canvas/11"/>
+<ab xml:id="c012R01" type="column" n="R01">勘<unclear>辨</unclear>スルニ脾胃ノ調治ハ古今</ab>
+<ab xml:id="c012R02" type="column" n="R02">皆非也如何トナレハ霍乱泄瀉ナト</ab>
+<ab xml:id="c012R03" type="column" n="R03">ハ脾胃ノ虚<unclear>氏</unclear>云ヘシ又胃不食吐</ab>
+<ab xml:id="c012R04" type="column" n="R04">逆水腫脹滿積聚ノ類皆實之</ab>
+<ab xml:id="c012R05" type="column" n="R05">是ヲ脾胃ノ虚ト云補藥ヲ用ル</ab>
+<ab xml:id="c012L01" type="column" n="L01">不審之宝丹玉丹ナトニテノ熱ヲ除キ</ab>
+<ab xml:id="c012L02" type="column" n="L02">タラハ十ニ二三ハ治スル<unclear>事</unclear>モ有ヘシ</ab>
+<ab xml:id="c012L03" type="column" n="L03">人参白术ナトニテノ脾胃ヲ補タラハ</ab>
+<ab xml:id="c012L04" type="column" n="L04">百ニ一二モ治スル<unclear>事</unclear>有ヘカラス</ab>
+<ab xml:id="c012L05" type="column" n="L05">温藥人ヲコロス冷藥人ヲコロサス病</ab>
+<pb n="013" facs="https://kokusho.nijl.ac.jp/biblio/300054999/canvas/12"/>
+<ab xml:id="c013R01" type="column" n="R01">者腹中ノ候ヲ詳ニスヘシ古人温藥</ab>
+<ab xml:id="c013R02" type="column" n="R02">ヲ用ル必瀉下ノ劑ヲ兼ル</ab>
+<ab xml:id="c013R03" type="column" n="R03">諸病ニ加減ト云<unclear>事</unclear>ハ有ヘカラス其故ハ</ab>
+<ab xml:id="c013R04" type="column" n="R04">熱シタル煩ニハ熱ヲサヘサマセハ諸</ab>
+<ab xml:id="c013R05" type="column" n="R05">証自ラ愈ル冷タル者ヲハ補</ab>
+<ab xml:id="c013L01" type="column" n="L01">暖シテ標証自然ニノ<unclear>ソ</unclear>ク者ナリ</ab>
+<ab xml:id="c013L02" type="column" n="L02">然ハ加減ヲ好ハ庸工ノイタス処カ</ab>
+<ab xml:id="c013L03" type="column" n="L03">藥ヲ製スルト云ハキサム古文ナリ</ab>
+<ab xml:id="c013L04" type="column" n="L04">藥ハ毒有テ烈シキ好シ法ハ越人</ab>
+<ab xml:id="c013L05" type="column" n="L05">長沙ニ求ヨ</ab>
+<pb n="014" facs="https://kokusho.nijl.ac.jp/biblio/300054999/canvas/13"/>
+<ab xml:id="c014R01" type="column" n="R01">癩病ハ<unclear>實</unclear>熱ノ病之砒霜ヲ用</ab>
+<ab xml:id="c014R02" type="column" n="R02">ル法最ヨシ</ab>
+<ab xml:id="c014R03" type="subscription" n="R03">乙酉歳霜月</ab>
+<ab xml:id="c014R04" type="subscription" n="R04">知足齋叟</ab>
+<ab xml:id="c014R05" type="subscription" n="R05">授<unclear>與</unclear></ab>
+<ab xml:id="c014R06" type="subscription" n="R06">澤藏司</ab>
+<ab xml:id="c014L01" type="inscription" n="L01">會陽疾毉</ab>
+<ab xml:id="c014L02" type="inscription" n="L02">原謙齋藏</ab>
+<pb n="015" facs="https://kokusho.nijl.ac.jp/biblio/300054999/canvas/14"/>
+<pb n="016" facs="https://kokusho.nijl.ac.jp/biblio/300054999/canvas/15"/></div></body></text></TEI>

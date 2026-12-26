@@ -1,0 +1,348 @@
+{
+  "title": "知足齋毉辯",
+  "catalogueTitle": "知足斎医弁",
+  "version": "0.1.0",
+  "release": "https://github.com/poplolioi11/chiba-300054999-chisokusai-iben/releases/tag/v0.1.0",
+  "source": {
+    "catalogue": "https://kokusho.nijl.ac.jp/biblio/300054999",
+    "manifest": "https://kokusho.nijl.ac.jp/biblio/300054999/manifest",
+    "chiba": "https://alc.chiba-u.jp/c-arc/koisho/"
+  },
+  "credit": "「知足斎医弁」（千葉大学附属図書館所蔵・提供）を翻刻・編集。",
+  "status": "AI 初錄，尚未逐欄回圖覆核。",
+  "pages": [
+    {
+      "n": 1,
+      "R": [],
+      "L": [],
+      "note": "攝影卡 CBUL-10613。書名 知足斎医弁，数量 1，所蔵者 千葉大学附属図書館 亥鼻分館，（備考）空白，函号 74412，撮影 国文学研究資料館，令和４年度 国文学研究資料館。",
+      "d": [],
+      "page_id": "001",
+      "canvas": "https://kokusho.nijl.ac.jp/biblio/300054999/canvas/0",
+      "source_sha256": "ee93d8265590001c630697be50ac45b7e90027100a643854d520e8444218d9e3",
+      "image": "https://kokusho.nijl.ac.jp/api/iiif/300054999/v4/CBUL/CBUL-10613/CBUL-10613-00000.tif/full/4800,/0/default.jpg"
+    },
+    {
+      "n": 2,
+      "R": [],
+      "L": [
+        "〖知〗足齋毉辯"
+      ],
+      "note": "單面黃褐封面，右側線裝，左上長題簽黑框殘損，右下貼標手寫74412、印東研。中下有蟲孔，畫面左附色卡，右及下附尺。",
+      "d": [
+        "L01 首字只見矢部及右側短筆。第四字下部作巫。"
+      ],
+      "page_id": "002",
+      "canvas": "https://kokusho.nijl.ac.jp/biblio/300054999/canvas/1",
+      "source_sha256": "65c77a2eb4c9906abeca878722c4ad8ae75cc48bf43a2cd5609b4827f7a2c1e0",
+      "image": "https://kokusho.nijl.ac.jp/api/iiif/300054999/v4/CBUL/CBUL-10613/CBUL-10613-00001.tif/full/4800,/0/default.jpg"
+    },
+    {
+      "n": 3,
+      "R": [
+        "甲斐徳本翁真蹟",
+        "毉辯",
+        "擇善居摹刻"
+      ],
+      "L": [],
+      "note": "右為朱紅地黑字圓角單框，中央二大字，右上左下各一小字欄。左面素紙空白。兩面中下各有蟲孔，右孔及辯字左旁。",
+      "d": [
+        "R02 篆隸形，首字下似巫，次字中部疊三倒三角。"
+      ],
+      "page_id": "003",
+      "canvas": "https://kokusho.nijl.ac.jp/biblio/300054999/canvas/2",
+      "source_sha256": "bd8fcd94dca6f9883e27ceeae2e3b28e198b07bd8a5ae4dfba1aa8b2b445894a",
+      "image": "https://kokusho.nijl.ac.jp/api/iiif/300054999/v4/CBUL/CBUL-10613/CBUL-10613-00002.tif/full/4800,/0/default.jpg"
+    },
+    {
+      "n": 4,
+      "R": [],
+      "L": [],
+      "note": "左右皆素紙空白，右外緣露朱紅紙邊，兩面各一斜小孔，無版框及字。",
+      "d": [],
+      "page_id": "004",
+      "canvas": "https://kokusho.nijl.ac.jp/biblio/300054999/canvas/3",
+      "source_sha256": "8fafdcd9df2be0f68534d4ebe7b554948d1aeccd369d6d44fb0f3acc598d281b",
+      "image": "https://kokusho.nijl.ac.jp/api/iiif/300054999/v4/CBUL/CBUL-10613/CBUL-10613-00003.tif/full/4800,/0/default.jpg"
+    },
+    {
+      "n": 5,
+      "R": [],
+      "L": [],
+      "note": "兩面空白。左面透見黑地白字及右下角印形，未錄。兩面中下小孔，書縫近下有深色斑。",
+      "d": [],
+      "page_id": "005",
+      "canvas": "https://kokusho.nijl.ac.jp/biblio/300054999/canvas/4",
+      "source_sha256": "fd71cbf07330cc730895639a0f0b6e7d9b513862f4c9a98526f5639d91813d04",
+      "image": "https://kokusho.nijl.ac.jp/api/iiif/300054999/v4/CBUL/CBUL-10613/CBUL-10613-00004.tif/full/4800,/0/default.jpg"
+    },
+    {
+      "n": 6,
+      "R": [],
+      "L": [
+        "毉之辯",
+        "万病利〖ツ〗カヘテ煩ト思",
+        "ヘシ人ノ身ハ上下ヌキトヲ",
+        "シ也上焦ヨリ飲食ヲ入",
+        "レハ中焦ニテ〖化〗シコシラヘテ"
+      ],
+      "note": "右面空白，近下有紫印反印及小孔。左面黑地白字題一欄、文四欄。上有朱圓篆印，字淡，左上藍號74412，右下紫印東洋醫學研究室。左版外近下有一橫。",
+      "d": [
+        "L02 万上橫下力，利下假名近ワ、ツ兩形。",
+        "L05 化右部似巳，亦可能作促或作。"
+      ],
+      "page_id": "006",
+      "canvas": "https://kokusho.nijl.ac.jp/biblio/300054999/canvas/5",
+      "source_sha256": "774eb5e7d1b19535cf867ca6c8ee776ffc15d8d322c0a9928c798a8c5f267a1c",
+      "image": "https://kokusho.nijl.ac.jp/api/iiif/300054999/v4/CBUL/CBUL-10613/CBUL-10613-00005.tif/full/4800,/0/default.jpg"
+    },
+    {
+      "n": 7,
+      "R": [
+        "下焦ヘヤル水汁ヲハ小便ニ",
+        "送リ〖粱〗糟ヲハ大便ニ送下",
+        "シテサハリモナク腹中ニテ",
+        "尅化シ下ス時ハ何ノ病モナ",
+        "クコヽロ能身モ熱セス天氣"
+      ],
+      "L": [
+        "ノ雲モナクハレテ日月ノ光モク",
+        "ラカラヌヨウ也若又腹中ニテ",
+        "食物化シカ子利ツカヘ水穀ノ",
+        "毒ヲ貯時ハ身ニ寒熱コモ",
+        "リ色々サマ〱ノ病トナリ煩也"
+      ],
+      "note": "兩面各五欄，黑地白字，左側版外近下二字樣。無明顯朱註。",
+      "d": [
+        "R02 送リ下似米旁右梁省形，或糅、粠。",
+        "R05 コ下短點似重文。",
+        "L03 カ下一字作子形，亦可讀ネ。",
+        "L05 首字形近リ、ワ。"
+      ],
+      "page_id": "007",
+      "canvas": "https://kokusho.nijl.ac.jp/biblio/300054999/canvas/6",
+      "source_sha256": "f38ff2275abb08a173e99db0d3bcab90aeec57796bf9dedc9a84d1821b1dbca4",
+      "image": "https://kokusho.nijl.ac.jp/api/iiif/300054999/v4/CBUL/CBUL-10613/CBUL-10613-00006.tif/full/4800,/0/default.jpg"
+    },
+    {
+      "n": 8,
+      "R": [
+        "喩ハ器ノ内ヘアワキモノヲ入口",
+        "ヲ塞テ有ニ似タリ何レノ病ヲモ",
+        "〖ヲ〗トウタセハ濁タル血ハスミテ熱",
+        "氣サメ筋ヤハラキ氣ハ能ナリ",
+        "頭ノ痛モノキ虫積ハナレ足アタヽ"
+      ],
+      "L": [
+        "マリ食モスヽミテ色々ノ煩ハノキテ",
+        "ナヲルナリ",
+        "脉浮表証皆風寒ヨリ起ト心",
+        "得ヘシ何レノ煩ナリトモ脉タニ浮",
+        "テ出ハ先麻桂ノ類ニテ汗ヲ出ヘシ"
+      ],
+      "note": "兩面黑地白字各五欄，左二短欄下大段空白。左版外近下見三。未見朱筆。",
+      "d": [
+        "R01 ワ及キ的末筆不清。",
+        "R03 首字作ワ形，上有兩小筆，疑ヲ、ツ。",
+        "R05 足アタ下短點，或重文。",
+        "L01 マ形上橫甚長。",
+        "L02 ヲル連寫。"
+      ],
+      "page_id": "008",
+      "canvas": "https://kokusho.nijl.ac.jp/biblio/300054999/canvas/7",
+      "source_sha256": "de50fb9dbdf017f9874c1394524921a0450f70754ad0f7d8db9cad1e6427a370",
+      "image": "https://kokusho.nijl.ac.jp/api/iiif/300054999/v4/CBUL/CBUL-10613/CBUL-10613-00007.tif/full/4800,/0/default.jpg"
+    },
+    {
+      "n": 9,
+      "R": [
+        "脉沉テハヤク打ハ必裏ノ病ナリ",
+        "裏証ト云ハ臟内ヘ病入テ胃ヨリ",
+        "起リ腹中ヨリモ〖ワ〗テ出タル",
+        "煩也只少シ下シテ好シ玉丹脾積",
+        "圓ナトヲ兼用〖ケ〗ヨシ巴豆ナトノ"
+      ],
+      "L": [
+        "大キニ入タル藥ニテハ身カモメル",
+        "ユヘ弱リタル病人幼者ナトハ用",
+        "カタシ",
+        "脉數熱氣ヲハ傷寒雜病ノ",
+        "コトク治スヘシ此外別ニ手板ナシ"
+      ],
+      "note": "左右各五欄，左三欄僅三字，下部大空白。左版外近下見四。右三、四欄間有小片擦白。",
+      "d": [
+        "R03 モ下疑ワ、ツ。",
+        "R05 用下似ケ，亦似シ。",
+        "L01 身下近カ、力，末字與メ連。",
+        "L05 手上有短點，板右旁疑反。"
+      ],
+      "page_id": "009",
+      "canvas": "https://kokusho.nijl.ac.jp/biblio/300054999/canvas/8",
+      "source_sha256": "8d13af6084a2c574a16dc704b6b5d7021e9556a80ff1fbed3dc45edb17d6cf73",
+      "image": "https://kokusho.nijl.ac.jp/api/iiif/300054999/v4/CBUL/CBUL-10613/CBUL-10613-00008.tif/full/4800,/0/default.jpg"
+    },
+    {
+      "n": 10,
+      "R": [
+        "治方ハ汗吐下和ヨリ外ノ秘術ナ",
+        "キソ何トコト〱ク神変不思",
+        "議ノ藥有ト人ノ云トモ別ナル〖テ〗ハナシ",
+        "タヽ病ハ熱シテ利ツカヘ身ノ内毒",
+        "コモリイツヘキ方ナク立居ニ苦ミ"
+      ],
+      "L": [
+        "〖悶〗テ煩ト思ヘシ万病先ハ風ヨリ",
+        "起ル",
+        "男女老少ニヨラス何ノ証トモ分別",
+        "シカタキ病有大方脉ハ平ニシテ少シハヤ",
+        "キ方ナリ〖瘡〗氣ヲフクムカト心ヲ付ヘシ"
+      ],
+      "note": "左右黑地白字各五欄，左二欄僅二字，下有大片留黑。左版外近下見五。右上白邊有短褐線。",
+      "d": [
+        "R02 コト下有長折重文符。",
+        "R03 ル下一筆折垂，或作コ、事省筆。",
+        "L01 首字上部三豎，下部似心，亦疑惱。",
+        "L05 瘡內形近戸下口。"
+      ],
+      "page_id": "010",
+      "canvas": "https://kokusho.nijl.ac.jp/biblio/300054999/canvas/9",
+      "source_sha256": "65d0787a28c38842a1280ac8e2e9b1234e51f0e8841351d3cd507a1b71f4d239",
+      "image": "https://kokusho.nijl.ac.jp/api/iiif/300054999/v4/CBUL/CBUL-10613/CBUL-10613-00009.tif/full/4800,/0/default.jpg"
+    },
+    {
+      "n": 11,
+      "R": [
+        "瘡氣ハ必骨痛テ寒サイフリヲ",
+        "スル身ウ經テヤスルモノ〖ワ〗伏熱ナリ",
+        "〖唐〗瘡ノ類横根〖淋〗病ニテノ声ノタヽ",
+        "ヌ〖事〗",
+        "惡瘡頭瘡身骨痛テ中風"
+      ],
+      "L": [
+        "ニ似タル病",
+        "咽氣脚氣乱心癲癇",
+        "筋ツマル〖事〗",
+        "物〖久〗テナヲリカ子タル此ノ類ノ病大方",
+        "瘡家ノ藥ニテヨシ"
+      ],
+      "note": "左右各五欄。右四、左一二三五等為短欄，下半多留黑，左版外近下六。左側書眉有黃褐斑。",
+      "d": [
+        "R02 身下似ウ，經或輕。ノ下似ワ或リ。",
+        "R03 首字三疊形，下似口。根下左三點右似門中木。",
+        "R04、L03 末均為橫折下垂符，暫疑事字略形。",
+        "L04 物下一字近ハ又連筆，子或ネ。"
+      ],
+      "page_id": "011",
+      "canvas": "https://kokusho.nijl.ac.jp/biblio/300054999/canvas/10",
+      "source_sha256": "bc0ddd91cda8ba98e92264819c5d332892028e56daee8a8c42864d40d97ec464",
+      "image": "https://kokusho.nijl.ac.jp/api/iiif/300054999/v4/CBUL/CBUL-10613/CBUL-10613-00010.tif/full/4800,/0/default.jpg"
+    },
+    {
+      "n": 12,
+      "R": [
+        "勘〖辨〗スルニ脾胃ノ調治ハ古今",
+        "皆非也如何トナレハ霍乱泄瀉ナト",
+        "ハ脾胃ノ虚〖氏〗云ヘシ又胃不食吐",
+        "逆水腫脹滿積聚ノ類皆實之",
+        "是ヲ脾胃ノ虚ト云補藥ヲ用ル"
+      ],
+      "L": [
+        "不審之宝丹玉丹ナトニテノ熱ヲ除キ",
+        "タラハ十ニ二三ハ治スル〖事〗モ有ヘシ",
+        "人参白术ナトニテノ脾胃ヲ補タラハ",
+        "百ニ一二モ治スル〖事〗有ヘカラス",
+        "温藥人ヲコロス冷藥人ヲコロサス病"
+      ],
+      "note": "兩面各五欄，左四欄下留黑。左版外近下七。左下邊有褐色擦痕。",
+      "d": [
+        "R01 第二字亦似辯。",
+        "R03 虚下形近氏，或ト字異筆。",
+        "R04 末之形亦似シ。",
+        "L01 審下似之，與宝間或有斷讀。",
+        "L02、L04 事候選均為上橫折直下形。",
+        "L03 白下字木旁帶點。"
+      ],
+      "page_id": "012",
+      "canvas": "https://kokusho.nijl.ac.jp/biblio/300054999/canvas/11",
+      "source_sha256": "c6b19ddc0170b8df417b9911c9b2b398c3e68559d96f3f2eff93f94ae582fc8c",
+      "image": "https://kokusho.nijl.ac.jp/api/iiif/300054999/v4/CBUL/CBUL-10613/CBUL-10613-00011.tif/full/4800,/0/default.jpg"
+    },
+    {
+      "n": 13,
+      "R": [
+        "者腹中ノ候ヲ詳ニスヘシ古人温藥",
+        "ヲ用ル必瀉下ノ劑ヲ兼ル",
+        "諸病ニ加減ト云〖事〗ハ有ヘカラス其故ハ",
+        "熱シタル煩ニハ熱ヲサヘサマセハ諸",
+        "証自ラ愈ル冷タル者ヲハ補"
+      ],
+      "L": [
+        "暖シテ標証自然ニノ〖ソ〗ク者ナリ",
+        "然ハ加減ヲ好ハ庸工ノイタス処カ",
+        "藥ヲ製スルト云ハキサム古文ナリ",
+        "藥ハ毒有テ烈シキ好シ法ハ越人",
+        "長沙ニ求ヨ"
+      ],
+      "note": "黑地白字左右各五欄，右二下部及左五中下留黑，左版外近下八。書縫附近右面有一道斜白紙紋。",
+      "d": [
+        "R03 云下橫折下垂，疑事略形。",
+        "L01 ノ下似ワ、ソ。",
+        "L02 処字右腳短而直，末カ或力。",
+        "L03 古文兩字連筆，亦疑古又。"
+      ],
+      "page_id": "013",
+      "canvas": "https://kokusho.nijl.ac.jp/biblio/300054999/canvas/12",
+      "source_sha256": "f88aaab7b1af30c375d5350809256c581bc84cf3f9eea96263ccbef926f18166",
+      "image": "https://kokusho.nijl.ac.jp/api/iiif/300054999/v4/CBUL/CBUL-10613/CBUL-10613-00012.tif/full/4800,/0/default.jpg"
+    },
+    {
+      "n": 14,
+      "R": [
+        "癩病ハ〖實〗熱ノ病之砒霜ヲ用",
+        "ル法最ヨシ",
+        "乙酉歳霜月",
+        "知足齋叟",
+        "授〖與〗",
+        "澤藏司"
+      ],
+      "L": [
+        "會陽疾毉",
+        "原謙齋藏"
+      ],
+      "note": "右面黑地白字，文末二欄，其左紀年、署名，署名下有大花押，末兩欄高低錯落。右面書眉左藍字74412，版外左下紫印東洋醫學研究室。左面下部偏右墨書題記二欄，上半留白，有淡印痕。",
+      "d": [
+        "R01 熱上字只見宀下交筆，或安。病下之或シ。",
+        "R04 叟下花押未當作文字。",
+        "R05 授下一字形近共、与。",
+        "L01 末字底似巫。",
+        "L02 第二字右部似兼。"
+      ],
+      "page_id": "014",
+      "canvas": "https://kokusho.nijl.ac.jp/biblio/300054999/canvas/13",
+      "source_sha256": "eadaf51cfbf0530e7c3aebf89383fb9e78ca076b536fc35425ce013fa5f35cba",
+      "image": "https://kokusho.nijl.ac.jp/api/iiif/300054999/v4/CBUL/CBUL-10613/CBUL-10613-00013.tif/full/4800,/0/default.jpg"
+    },
+    {
+      "n": 15,
+      "R": [],
+      "L": [],
+      "note": "右面空白，右下斜貼紅框小標，墨字橫置難辨，標外有殘朱印及黑筆鉤形。左為封底內面，左上折邊有淡筆似「も」。左右有褐斑。",
+      "d": [],
+      "page_id": "015",
+      "canvas": "https://kokusho.nijl.ac.jp/biblio/300054999/canvas/14",
+      "source_sha256": "e8d360b2c1de4a0039532aef98eb56a34f1a89ef20d153f304fdaaa9cdffaf5a",
+      "image": "https://kokusho.nijl.ac.jp/api/iiif/300054999/v4/CBUL/CBUL-10613/CBUL-10613-00014.tif/full/4800,/0/default.jpg"
+    },
+    {
+      "n": 16,
+      "R": [],
+      "L": [],
+      "note": "封底單面，左側線裝。封皮褐斑分布，四邊磨褪，底部破痕，未見可辨字或貼簽。",
+      "d": [],
+      "page_id": "016",
+      "canvas": "https://kokusho.nijl.ac.jp/biblio/300054999/canvas/15",
+      "source_sha256": "96c8da951fa4d34a0596a9385dfff7dbdbeba860c0267f4a861476525619938d",
+      "image": "https://kokusho.nijl.ac.jp/api/iiif/300054999/v4/CBUL/CBUL-10613/CBUL-10613-00015.tif/full/4800,/0/default.jpg"
+    }
+  ]
+}
